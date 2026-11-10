@@ -1,8 +1,15 @@
-# Obsidian Tasks (Clean Dark Theme Android Widget)
+# Obsidian Tasks (Android Widget + Windows App)
 
-A clean, minimalist dark theme Android widget for your local **Obsidian** markdown vault. Check or uncheck to-dos right from your home screen without opening Obsidian, with built-in background synchronization to your **Nextcloud** cloud instance via WebDAV.
+A clean, minimalist dark-theme Android home-screen widget and Windows app for the to-do list in your **Obsidian** markdown vault. Tick, add and edit tasks without opening Obsidian. Optional **Nextcloud** sync (WebDAV) works alongside Obsidian's Remotely Save plugin without conflicts.
+
+<p align="center">
+  <img src="docs/screenshots/android-widget.png" alt="Android home-screen widget" height="420">
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/desktop.png" alt="Windows desktop app" height="420">
+</p>
 
 **Author:** [Thomaspatrick14](https://github.com/Thomaspatrick14)  
+**License:** [MIT](LICENSE)  
 **Repository:** [https://github.com/Thomaspatrick14/obsidian-tasks-widget](https://github.com/Thomaspatrick14/obsidian-tasks-widget)
 
 ---
@@ -86,6 +93,9 @@ Or download the APK to your phone and tap to install/update.
 
 ## 👤 Author
 Developed by **[Thomaspatrick14](https://github.com/Thomaspatrick14)**
+
+## 📄 License
+[MIT](LICENSE): free to use, modify and share.
 
 ---
 

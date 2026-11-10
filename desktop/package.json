@@ -4,6 +4,7 @@
   "version": "1.1.0",
   "description": "Desktop widget for an Obsidian markdown to-do note",
   "author": "Thomaspatrick14",
+  "license": "MIT",
   "main": "src/main.js",
   "scripts": {
     "start": "electron .",
