@@ -17,6 +17,16 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // Released APKs (v1.0.x, v1.1.0) are signed with JP's original debug key. Android only updates an
+    // installed app when the key matches, so builds must keep using it. The path is machine-specific and
+    // lives in the user-level ~/.gradle/gradle.properties (obsidianTasksDebugKeystore=...), not in the repo.
+    // Without it, Gradle's default debug key is used (fine for a fresh install, not for updates).
+    signingConfigs {
+        getByName("debug") {
+            (project.findProperty("obsidianTasksDebugKeystore") as String?)?.let { storeFile = file(it) }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
